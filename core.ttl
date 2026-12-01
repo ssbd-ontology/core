@@ -61,7 +61,7 @@ Safe and sustainable by design (SSbD) can be described as an approach that focus
     bibo:doi "tbd" ;
     bibo:status <http://purl.org/ontology/bibo/status/forthcoming> ;
     vann:preferredNamespacePrefix "ssbd" ;
-    vann:preferredNamespaceUri "https://w3id.org/ssbd" ;
+    vann:preferredNamespaceUri "https://w3id.org/ssbd/" ;
     owl:priorVersion "0.0.0" ;
     owl:versionInfo "0.0.1" ;
     foaf:homepage <https://ssbd-ontology.github.io/core/> ;
