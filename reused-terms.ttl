@@ -238,7 +238,7 @@ prov:SoftwareAgent
     rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
     rdfs:label "SoftwareAgent" ;
     skos:prefLabel "SoftwareAgent"@en ;
-    rdfs:subClassOf :Agent ;
+    rdfs:subClassOf prov:Agent ;
     prov:category "expanded" ;
     prov:component "agents-responsibility" ;
     prov:definition "A software agent is running software."@en ;
