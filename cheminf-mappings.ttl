@@ -11,9 +11,9 @@
 @prefix prov: <http://www.w3.org/ns/prov#> .
 
 <https://w3id.org/ssbd/core/cheminf-mappings> a owl:Ontology ;
-    owl:versionIRI <https://w3id.org/ssbd/core/0.0.1/cheminf-mappings> ;
-    owl:imports <https://w3id.org/ssbd/core/0.0.1/core> ,
-                <https://w3id.org/ssbd/core/0.0.1/cheminf> ;
+    owl:versionIRI <https://w3id.org/ssbd/core/0.1.0/cheminf-mappings> ;
+    owl:imports <https://w3id.org/ssbd/core/0.1.0/core> ,
+                <https://w3id.org/ssbd/core/0.1.0/cheminf> ;
     dcterms:abstract "Mapping CHEMINF to the SSbD Core Ontology."@en ;
     dcterms:title "CHEMINF mappings"@en .
 

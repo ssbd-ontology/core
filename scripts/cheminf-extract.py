@@ -17,7 +17,7 @@ from tripper.errors import UniquenessError
 # Ontology description
 ontology_iri = "https://w3id.org/ssbd/core/cheminf"
 ontology_descr = {
-    OWL.versionIRI: "https://w3id.org/ssbd/core/0.0.1/cheminf",
+    OWL.versionIRI: "https://w3id.org/ssbd/core/0.1.0/cheminf",
     DCTERMS.abstract: Literal(
         "The CHEMINF module of SSbD Core Ontology "
         "providing a taxonomy for chemical descriptors.",
@@ -263,7 +263,7 @@ for term in ignored_terms:
 # Add ontology to triplestore
 triples = [
     (ontology_iri, RDF.type, OWL.Ontology),
-    (ontology_iri, OWL.imports, "https://w3id.org/ssbd/core/0.0.1/reused-terms"),
+    (ontology_iri, OWL.imports, "https://w3id.org/ssbd/core/0.1.0/reused-terms"),
 ]
 for p, o in ontology_descr.items():
     triples.append((ontology_iri, p, o))
