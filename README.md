@@ -8,6 +8,12 @@
 
 SSbD Core Ontology provides semantic annotations for the [Safe and Sustainable by Design](https://research-and-innovation.ec.europa.eu/research-area/industrial-research-and-innovation/chemicals-and-advanced-materials/safe-and-sustainable-design_en) (SSbD) approach to guide the innovation process for chemicals and materials. It adheres to the recommendations specified by DCAT-AP 3.0.1 as implemented in Tripper, and builds on PROV-O for provenance. It is constructed to be easily aligned with EMMO.
 
+The SSbD Ontology is set up with an umber of modules. The `ssbd.ttl` file is the main point of entry which imports everything, and
+inlcludes the full ontology metadata. The `core.ttl` module contains the core foundations of the ontology.
+The other modules are domain/theme-specific, and these import core.ttl.
+Note that the all concepts live in the same namespace `https://w3id.org/ssbd/`, but each module has a unique IRI.
+
+
 ## Documentation
 
 Documentation is available at the project website (https://ssbd-ontology.github.io/core), including:
