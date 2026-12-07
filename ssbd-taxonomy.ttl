@@ -8,7 +8,7 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix ssbd: <https://w3id.org/ssbd/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@base <https://w3id.org/ssbd/core/ssbd-taxonomy> .
+@base <https://w3id.org/ssbd/> .
 
 <https://w3id.org/ssbd/core/ssbd-taxonomy> rdf:type owl:Ontology ;
                                             owl:imports <https://w3id.org/ssbd/core/0.0.1/reused-terms> ;
@@ -21,8 +21,6 @@
 #    Object Properties
 #################################################################
 
-###  https://w3id.org/ssbd/assesses
-ssbd:assesses rdf:type owl:ObjectProperty .
 
 
 #################################################################
