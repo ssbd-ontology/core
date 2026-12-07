@@ -11,7 +11,7 @@
 @base <https://w3id.org/ssbd/> .
 
 <https://w3id.org/ssbd/core/ssbd-taxonomy> rdf:type owl:Ontology ;
-                                            owl:imports <https://w3id.org/ssbd/core/0.0.1/reused-terms> ;
+                                            owl:imports <https://w3id.org/ssbd/core/0.0.1/core> ;
                                             owl:versionIRI <https://w3id.org/ssbd/core/0.0.1/ssbd-taxonomy> ;
                                             dcterms:abstract "Taxonomy useful for categorizing activities and outputs of activities within the SSbD framework."@en ;
                                             dcterms:title "SSbD Taxonomy"@en .

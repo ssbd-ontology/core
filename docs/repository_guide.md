@@ -8,7 +8,7 @@ Note that the documentation and workflows are further refined according to the n
 
 To generate the documentation locally please write the command
 ```bash
-ontokit docs --imported --recursive --ontology-file=core.ttl --docs-dir=docs .
+ontokit docs --imported --recursive --ontology-file=ssbd.ttl --docs-dir=docs .
 ```
 
 Note that it was chosen to include imported ontologies recursively since the ontology does not explicitly import ontologies from

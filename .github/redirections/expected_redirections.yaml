@@ -14,9 +14,16 @@
 ---
 redirections:
 
-  http://localhost:8080/ssbd:                  https://ssbd-ontology.github.io/core/core.ttl
-  http://localhost:8080/ssbd/:                 https://ssbd-ontology.github.io/core/core.ttl
-  http://localhost:8080/ssbd/0.0.1:            https://ssbd-ontology.github.io/core/versions/0.0.1/core.ttl
-  http://localhost:8080/ssbd/0.0.1/:           https://ssbd-ontology.github.io/core/versions/0.0.1/core.ttl
+  http://localhost:8080/ssbd:                  https://ssbd-ontology.github.io/core/ssbd.ttl
+  http://localhost:8080/ssbd/:                 https://ssbd-ontology.github.io/core/ssbd.ttl
+  http://localhost:8080/ssbd/0.0.1:            https://ssbd-ontology.github.io/core/versions/0.0.1/ssbd.ttl
+  http://localhost:8080/ssbd/0.0.1/:           https://ssbd-ontology.github.io/core/versions/0.0.1/ssbd.ttl
 
-  https://w3id.org/ssbd/Computation:           https://ssbd-ontology.github.io/core/core.ttl
+  # Modules: all modules, including core, follow the same pattern
+  http://localhost:8080/ssbd/core/core:        https://raw.githubusercontent.com/ssbd-ontology/core/main/core.ttl
+  http://localhost:8080/ssbd/core/models:      https://raw.githubusercontent.com/ssbd-ontology/core/main/models.ttl
+  http://localhost:8080/ssbd/core/ssbd:        https://raw.githubusercontent.com/ssbd-ontology/core/main/ssbd.ttl
+  http://localhost:8080/ssbd/core/0.0.1/core:  https://raw.githubusercontent.com/ssbd-ontology/core/0.0.1/core.ttl
+  http://localhost:8080/ssbd/core/0.0.1/models: https://raw.githubusercontent.com/ssbd-ontology/core/0.0.1/models.ttl
+
+  https://w3id.org/ssbd/Computation:           https://ssbd-ontology.github.io/core/ssbd.ttl

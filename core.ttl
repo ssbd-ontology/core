@@ -24,72 +24,16 @@
 <https://w3id.org/ssbd/core/core>
     rdf:type owl:Ontology ;
     owl:versionIRI <https://w3id.org/ssbd/core/0.0.1/core> ;
-    owl:imports
-        <https://w3id.org/ssbd/core/0.0.1/contributors> ,
-        <https://w3id.org/ssbd/core/0.0.1/matter> ,
-        <https://w3id.org/ssbd/core/0.0.1/models> ,
-        <https://w3id.org/ssbd/core/0.0.1/cheminf-mappings> ,
-        <https://w3id.org/ssbd/core/0.0.1/biological-descriptors> ,
-        <https://w3id.org/ssbd/core/0.0.1/physical-descriptors> ,
-        <https://w3id.org/ssbd/core/0.0.1/ssbd-taxonomy> ;
-    dcatap:status "Under Development" ;
-    dcterms:abstract """The SSbD Core Ontology provides the semantic basis for safe and sustainability by design.
+    owl:imports <https://w3id.org/ssbd/core/0.0.1/reused-terms> ;
+    dcterms:abstract """
+This module is a part of the [SSbD Core Ontology](https://w3id.org/ssbd/).
 
-The SSbD Core Ontology expands on the annotation schema provided by tripper, which again expands on the DCAT-AP.
-
-Safe and sustainable by design (SSbD) can be described as an approach that focuses on providing a function (or service), while avoiding onerous environmental footprints and chemical properties that may be harmful to human health or the environment.  In essence, the SSbD approach aims to identifying and minimizing, at an early phase of the innovation process, the impacts concerning safety for humans and the environment and for sustainability, minimizing the environmental footprint, in particular regarding climate change and resource use and, protecting ecosystems and biodiversity, taking a lifecycle perspective. The SSbD approach addresses the safety and sustainability of the material/ chemical/ product and associated processes along the whole life cycle, including all the steps of the research and development (R&D) phase, production, use, recycling, and disposal.
-
+It is the base module of the ontology, defining the core classes and the parthood, causal and semiotic relations that the other modules build on.
+The full ontology, with all modules, is imported via https://w3id.org/ssbd/.
 """@en ;
-    dcterms:bibliographicCitation "xxx" ;
-    dcterms:created "2025-09-08" ;
-    dcterms:creator <https://orcid.org/0000-0002-1560-809X> ,
-                    <https://orcid.org/0000-0001-8869-3718> ,
-                    <https://orcid.org/0000-0002-1849-5246> ,
-                    <https://orcid.org/0000-0002-8053-8198> ,
-                    <https://orcid.org/0000-0002-2705-2068> ,
-                    <https://orcid.org/0000-0002-0719-4907> ,
-                    <https://orcid.org/0000-0002-6396-0848> ,
-                    <https://orcid.org/0000-0002-3372-4801> ;
-    dcterms:contributor <https://orcid.org/0000-0003-4250-4584> ;
-    dcterms:hasFormat <https://www.w3.org/TR/turtle/> ;
-    #dcterms:issued "xxxx-xx-xxT00:00:00"^^xsd:dateTime ;
     dcterms:license "https://creativecommons.org/licenses/by/4.0/legalcode" ;
-    #dcterms:modified "xxxx-xx-xxT00:00:00"^^xsd:dateTime ;
-    dcterms:publisher <https://pink-project.eu/> ;
-    #dcterms:source "Relevant PINK deliverable" ;
-    dcterms:title "SSbD Core Ontology"@en ;
-    bibo:doi "tbd" ;
-    bibo:status <http://purl.org/ontology/bibo/status/forthcoming> ;
-    vann:preferredNamespacePrefix "ssbd" ;
-    vann:preferredNamespaceUri "https://w3id.org/ssbd/" ;
-    owl:priorVersion "0.0.0" ;
-    owl:versionInfo "0.0.1" ;
-    foaf:homepage <https://ssbd-ontology.github.io/core/> ;
-    foaf:logo <https://tess.elixir-europe.org/system/content_providers/images/000/000/777/original/pink-logo-orange-colorB-500.png> ;
-    widoco:introduction """
-The SSbD Core Ontology has a modular structure and aims to cover the following features:
-
-* Allow to categorise resources (datasets, models, software, etc) according to their SSbD dimensions and categories/sub-categories.
-* Provenance, based on the [PROV-O](https://www.w3.org/TR/prov-o/) ontology. PROV-O is fully adapted by the SSbD Core Ontology, having the three top-level PROV-O classes, *Activity*, *Entity* and *Agent* in root.
-* Extension of the basic PROV-O provenance to complex scientific workflows with spatial and temporal parts.
-* Allow documentation of workflows that have not (yet) been executed. Such documentation is done at class-level. When executed individuals should be created for the evaluated activities and their input and output providing a full PROV-O provenance graph.
-* Top-level taxonomy for (advanced) materials and chemicals based on [EMMO](https://emmc.eu/emmo/) with mappings to [ChEBI](https://www.ebi.ac.uk/chebi/) for chemicals.
-* Categorisation models.
-* Strong taxonomy for relations, which are grouped into:
-  - [parthood relations](https://ssbd-ontology.github.io/core/docs/background.html#parthood-relations), based on mereology
-  - [causal relations](https://ssbd-ontology.github.io/core/docs/background.html#causal-relations), based on causality
-  - [semiotic relations](https://ssbd-ontology.github.io/core/docs/background.html#semiotic-relations), based on [Pierse semiotics](https://plato.stanford.edu/entries/peirce-semiotics/)
-
-Separate reference documentations exists for the following sub-modules:
-
-* [ddoc](https://ssbd-ontology.github.io/core/widoco-ddoc/index-en.html): The Tripper data documentation vocabulary, with terms reused from other ontologies and vocabularies. Mainly [Dublin Core](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/), [FOAF](http://xmlns.com/foaf/spec/) and similar basic vocabularies.
-* [reused-terms](https://ssbd-ontology.github.io/core/widoco-reused-terms/index-en.html): Additional reused terms by the SSbD Core Ontology ([DCAT](https://www.w3.org/TR/vocab-dcat-3/), [PROV-O](https://www.w3.org/TR/prov-o/), etc).
-* [matter](https://ssbd-ontology.github.io/core/widoco-matter/index-en.html): Taxonomy for (advanced) materials and chemicals
-* [models](https://ssbd-ontology.github.io/core/widoco-models/index-en.html): Taxonomy for models.
-
-The root of the SSbD Core Ontology is shown below. More information can be found in the [background](https://ssbd-ontology.github.io/core/docs/background.html) section.
-
-"""@en .
+    dcterms:title "SSbD Core base module"@en ;
+    owl:versionInfo "0.0.1" .
 
 
 
@@ -662,16 +606,6 @@ emmo:ChemicalEntity rdfs:subClassOf :Matter .
     rdfs:label "profiler"@en ;
     skos:definition "A software that identify the affiliation of the target chemical(s) to preliminary defined categories (functional groups/alerts)."@en ;
     skos:scopeNote "The outcome of the profiling determines the most appropriate way to search for analogues, but they are also useful for preliminary screening or prioritization of substances."@en .
-
-:QSARSoftware rdf:type owl:Class ;
-    rdfs:subClassOf :Software , [
-        a owl:Restriction ;
-        owl:onProperty :implementsModel ;
-        owl:someValuesFrom :QSARModel
-    ] ;
-    skos:prefLabel "QSARSoftware"@en ;
-    rdfs:label "QSAR software"@en ;
-    skos:definition "A software implementing a QSAR model."@en .
 
 :Datum rdf:type owl:Class ;
     rdfs:subClassOf :Data ;

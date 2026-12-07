@@ -23,7 +23,7 @@
 <https://w3id.org/ssbd/core/models> rdf:type owl:Ontology ;
                                 owl:versionIRI <https://w3id.org/ssbd/core/0.0.1/models> ;
                                 dcterms:abstract "The Models module of SSbD Core Ontology providing a taxonomy for models."@en ;
-                                owl:imports <https://w3id.org/ssbd/core/0.0.1/reused-terms> ;
+                                owl:imports <https://w3id.org/ssbd/core/0.0.1/core> ;
                                 dcterms:title "Models"@en ;
                                 widoco:introduction """
 This module is a part of the [SSbD Core Ontology](https://ssbd-ontology.github.io/core/widoco/index-en.html).
@@ -536,12 +536,6 @@ ssbd:ImageSegmentation rdf:type owl:Class ;
                        rdfs:label "image segmentation"@en .
 
 
-###  https://w3id.org/ssbd/Information
-ssbd:Information rdf:type owl:Class ;
-	         skos:prefLabel "Information"@en ;
-	         rdfs:label "information"@en .
-
-
 ###  https://w3id.org/ssbd/KnowledgeRepresentation
 ssbd:KnowledgeRepresentation rdf:type owl:Class ;
                              rdfs:subClassOf ssbd:CognitionAndLearningModel ;
@@ -601,12 +595,6 @@ ssbd:MachineTranslation rdf:type owl:Class ;
                         skos:definition "A natural language understanding model that enables machine translation to move beyond word-for-word substitution by analyzing intent, context, and semantic meaning."@en ;
                         skos:prefLabel "MachineTranslation"@en ;
                         rdfs:label "machine translation"@en .
-
-
-###  https://w3id.org/ssbd/Model
-ssbd:Model rdf:type owl:Class ;
-           skos:prefLabel "Model"@en ;
-           rdfs:label "model"@en .
 
 
 ###  https://w3id.org/ssbd/ModernGenerativeAIModel
@@ -787,12 +775,6 @@ ssbd:SiameseNeuralNetwork rdf:type owl:Class ;
                           rdfs:label "Siamese neural network"@en .
 
 
-###  https://w3id.org/ssbd/Software
-ssbd:Software rdf:type owl:Class ;
-              skos:prefLabel "Software"@en ;
-              rdfs:label "software"@en .
-
-
 ###  https://w3id.org/ssbd/StepwiseRegressionModel
 ssbd:StepwiseRegressionModel rdf:type owl:Class ;
                         rdfs:subClassOf ssbd:RegressionModel ;
@@ -868,6 +850,16 @@ ssbd:XGBoostRegressor rdf:type owl:Class ;
                      rdfs:label "XGBoost regressor"@en ;
                      skos:scopeNote "XGBoost Regressor is widely used in data science competitions and real-world applications due to its speed, performance, and features like built-in regularization and automatic handling of missing values."@en .
 
+
+ssbd:QSARSoftware rdf:type owl:Class ;
+    rdfs:subClassOf ssbd:Software , [
+        a owl:Restriction ;
+        owl:onProperty ssbd:implementsModel ;
+        owl:someValuesFrom ssbd:QSARModel
+    ] ;
+    skos:prefLabel "QSARSoftware"@en ;
+    rdfs:label "QSAR software"@en ;
+    skos:definition "A software implementing a QSAR model."@en .
 
 ssbd:QSARModel a owl:Class ;
     rdfs:subClassOf emmo:MathematicalModel ;

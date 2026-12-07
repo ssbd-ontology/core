@@ -20,7 +20,7 @@ Documentation is available at the project website (https://ssbd-ontology.github.
 
 Reference documentation:
 
-- [Reference Index](https://ssbd-ontology.github.io/core/core.html)
+- [Reference Index](https://ssbd-ontology.github.io/core/ssbd.html)
 - [Properties Index](https://ssbd-ontology.github.io/core/properties.html)
 - [SSbDAssessments Index](https://ssbd-ontology.github.io/core/ssbdtaxonomy.html)
 - [Models Index](https://ssbd-ontology.github.io/core/models.html)
@@ -29,7 +29,7 @@ Reference documentation:
 
 ## Repository structure
 
-- `core.ttl` is the main ontology module. The other top-level Turtle files provide companion modules and alignments, including the matter, models, taxonomy, CHEMINF, DCAT, ChEBI, contributor, and reused-term definitions used by the project.
+- `ssbd.ttl` imports all modules and makes up the full SSbD Core Ontology. `core.ttl` is the base module, defining the core classes and relations that the other modules build on. The other Turtle files provide companion modules and alignments, including the matter, models, taxonomy, CHEMINF, DCAT, ChEBI, contributor, and reused-term definitions used by the project.
 - `docs/` contains the project documentation source for GitHub Pages, including background material, usage guidance, module descriptions, and supporting figures.
 - `sources/` stores the tabular source files used to derive SSbD taxonomy content.
 - `validation/` contains SHACL generation and validation tooling. See [validation/README.md](validation/README.md) for more information on approach and usage.
