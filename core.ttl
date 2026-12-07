@@ -38,6 +38,33 @@ The full ontology, with all modules, is imported via https://w3id.org/ssbd/.
 
 
 #################################################################
+#    Annotation properties
+#################################################################
+
+# Modelled on dcterms:format and dcat:mediaType, which have dcat:Distribution
+# as domain and hence cannot be used to state the format of a dataset class
+# before any distribution exists. No rdfs:domain is given, since these
+# properties are meant to annotate classes (e.g. subclasses of ssbd:Dataset).
+:expectedFormat rdf:type owl:AnnotationProperty ;
+    skos:prefLabel "expectedFormat"@en ;
+    rdfs:label "expected format"@en ;
+    skos:definition "The file format that distributions of a dataset, or of datasets belonging to a dataset class, are expected to have."@en ;
+    vann:usageNote "Intended for annotating subclasses of ssbd:Dataset (or individual datasets) before any distribution exists. Use ssbd:expectedMediaType instead if the format is defined by [IANA](https://www.iana.org/assignments/media-types/media-types.xhtml); otherwise give a free-text format string. When a distribution is created, its format should be stated with dcterms:format."@en ;
+    skos:example "ex:ToxicityDataset rdfs:subClassOf ssbd:Dataset ; ssbd:expectedFormat \"HDF5\" ."@en ;
+    rdfs:seeAlso dcterms:format .
+
+:expectedMediaType rdf:type owl:AnnotationProperty ;
+    rdfs:subPropertyOf :expectedFormat ;
+    skos:prefLabel "expectedMediaType"@en ;
+    rdfs:label "expected media type"@en ;
+    skos:definition "The IANA media type that distributions of a dataset, or of datasets belonging to a dataset class, are expected to have."@en ;
+    vann:usageNote "Intended for annotating subclasses of ssbd:Dataset (or individual datasets) before any distribution exists. The value SHOULD be an IRI of a media type defined by [IANA](https://www.iana.org/assignments/media-types/media-types.xhtml), e.g. <https://www.iana.org/assignments/media-types/text/csv>. When a distribution is created, its media type should be stated with dcat:mediaType."@en ;
+    skos:example "ex:ToxicityDataset rdfs:subClassOf ssbd:Dataset ; ssbd:expectedMediaType <https://www.iana.org/assignments/media-types/text/csv> ."@en ;
+    rdfs:seeAlso dcat:mediaType .
+
+
+
+#################################################################
 #    Data properties
 #################################################################
 
