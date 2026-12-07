@@ -13,9 +13,9 @@
 
 
 <https://w3id.org/ssbd/core/docs/paracetamol-example> a owl:Ontology ;
-    owl:versionIRI <https://w3id.org/ssbd/core/0.0.1/docs/paracetamol-example> ;
+    owl:versionIRI <https://w3id.org/ssbd/core/0.1.0/docs/paracetamol-example> ;
     owl:imports
-        <https://w3id.org/ssbd/core/0.0.1> ;
+        <https://w3id.org/ssbd/core/0.1.0> ;
     dcterms:abstract "Example of how a modelling case for the toxicity of paracetamol can be represented in the knowledge base."@en ;
     dcterms:title "Paracetamol example"@en .
 

@@ -21,8 +21,8 @@
 @base <https://w3id.org/ssbd/> .
 
 <https://w3id.org/ssbd/core/matter> rdf:type owl:Ontology ;
-                               owl:versionIRI <https://w3id.org/ssbd/core/0.0.1/matter> ;
-                               owl:imports <https://w3id.org/ssbd/core/0.0.1/core> ;
+                               owl:versionIRI <https://w3id.org/ssbd/core/0.1.0/matter> ;
+                               owl:imports <https://w3id.org/ssbd/core/0.1.0/core> ;
                                dcterms:abstract """
 This module is a part of the [SSbD Core Ontology](https://w3id.org/ssbd).
 Matter is a physical entity that possess mass and occupies volume.
