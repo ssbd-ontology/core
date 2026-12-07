@@ -134,7 +134,7 @@ The root of the SSbD Core Ontology is shown below. More information can be found
     rdfs:subPropertyOf :parthood ;
     skos:prefLabel "overlaps"@en ;
     rdfs:label "overlaps"@en ;
-    owl:propertyDisjointWith :nonOverlaps ;
+    owl:propertyDisjointWith :notOverlaps ;
     skos:definition "The relation between two individuals representing entities that share at least one of their parts."@en .
 
 :notOverlaps rdf:type owl:ObjectProperty, owl:SymmetricProperty, owl:IrreflexiveProperty ;
