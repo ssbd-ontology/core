@@ -21,8 +21,6 @@
 #    Object Properties
 #################################################################
 
-###  https://w3id.org/ssbd/assesses
-ssbd:assesses rdf:type owl:ObjectProperty .
 
 
 #################################################################

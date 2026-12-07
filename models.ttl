@@ -37,13 +37,6 @@ A figure showing how the SSbD Core Ontology categorise models can be found [here
 #    Object Properties
 #################################################################
 
-###  https://w3id.org/ssbd/hasParticipant
-ssbd:hasParticipant rdf:type owl:ObjectProperty .
-
-
-###  https://w3id.org/ssbd/implementsModel
-ssbd:implementsModel rdf:type owl:ObjectProperty .
-
 
 #################################################################
 #    Classes
