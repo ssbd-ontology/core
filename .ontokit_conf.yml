@@ -10,6 +10,28 @@ BUILD_DIR: build
 # Example subset:
 REFERENCE_SUBSECTIONS: all
 #
+# Order of the modules in the reference index: core and ssbd-taxonomy
+# first, followed by the remaining modules in alphabetical order.
+# Modules are given by name, IRI or version IRI.  Modules not listed
+# are shown after these.
+REFERENCE_MODULE_ORDER:
+  - core
+  - ssbd-taxonomy
+  - biological-descriptors
+  - cheminf
+  - cheminf-mappings
+  - contributors
+  - matter
+  - models
+  - physical-descriptors
+  - reused-terms
+#
+# Leave the top module (which only imports the other modules) out of the
+# reference index.  Given by IRI, since the squashed ontology used by the
+# other reference indices is also named "ssbd".
+REFERENCE_EXCLUDE_MODULES:
+  - https://w3id.org/ssbd/core/ssbd
+#
 # Optional: additional reference indices for `ontokit docs`.
 REFERENCE_INDICES:
   - title: Properties Index
