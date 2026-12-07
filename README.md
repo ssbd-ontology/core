@@ -8,6 +8,12 @@
 
 SSbD Core Ontology provides semantic annotations for the [Safe and Sustainable by Design](https://research-and-innovation.ec.europa.eu/research-area/industrial-research-and-innovation/chemicals-and-advanced-materials/safe-and-sustainable-design_en) (SSbD) approach to guide the innovation process for chemicals and materials. It adheres to the recommendations specified by DCAT-AP 3.0.1 as implemented in Tripper, and builds on PROV-O for provenance. It is constructed to be easily aligned with EMMO.
 
+The SSbD Ontology is set up with an umber of modules. The `ssbd.ttl` file is the main point of entry which imports everything, and
+inlcludes the full ontology metadata. The `core.ttl` module contains the core foundations of the ontology.
+The other modules are domain/theme-specific, and these import core.ttl.
+Note that the all concepts live in the same namespace `https://w3id.org/ssbd/`, but each module has a unique IRI.
+
+
 ## Documentation
 
 Documentation is available at the project website (https://ssbd-ontology.github.io/core), including:
@@ -20,7 +26,7 @@ Documentation is available at the project website (https://ssbd-ontology.github.
 
 Reference documentation:
 
-- [Reference Index](https://ssbd-ontology.github.io/core/core.html)
+- [Reference Index](https://ssbd-ontology.github.io/core/ssbd.html)
 - [Properties Index](https://ssbd-ontology.github.io/core/properties.html)
 - [SSbDAssessments Index](https://ssbd-ontology.github.io/core/ssbdtaxonomy.html)
 - [Models Index](https://ssbd-ontology.github.io/core/models.html)
@@ -29,7 +35,7 @@ Reference documentation:
 
 ## Repository structure
 
-- `core.ttl` is the main ontology module. The other top-level Turtle files provide companion modules and alignments, including the matter, models, taxonomy, CHEMINF, DCAT, ChEBI, contributor, and reused-term definitions used by the project.
+- `ssbd.ttl` imports all modules and makes up the full SSbD Core Ontology. `core.ttl` is the base module, defining the core classes and relations that the other modules build on. The other Turtle files provide companion modules and alignments, including the matter, models, taxonomy, CHEMINF, DCAT, ChEBI, contributor, and reused-term definitions used by the project.
 - `docs/` contains the project documentation source for GitHub Pages, including background material, usage guidance, module descriptions, and supporting figures.
 - `sources/` stores the tabular source files used to derive SSbD taxonomy content.
 - `validation/` contains SHACL generation and validation tooling. See [validation/README.md](validation/README.md) for more information on approach and usage.

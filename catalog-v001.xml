@@ -2,6 +2,7 @@
 <catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
   <group id="Folder Repository, directory=, recursive=true, Auto-Update=false, version=2" prefer="public" xml:base="">
 
+    <uri name="https://w3id.org/ssbd/core/0.0.1/ssbd"                    uri="./ssbd.ttl"/>
     <uri name="https://w3id.org/ssbd/core/0.0.1/core"                    uri="./core.ttl"/>
     <uri name="https://w3id.org/ssbd/core/0.0.1/contributors"            uri="./contributors.ttl"/>
     <uri name="https://w3id.org/ssbd/core/0.0.1/reused-terms"            uri="./reused-terms.ttl"/>

@@ -77,7 +77,7 @@ This process is explained in more detail in the [tutorial on documenting your da
 [CHEMINF descriptors module]: https://ssbd-ontology.github.io/core/docs/cheminf.html
 [tutorial on documenting your data using tables]: https://ssbd-ontology.github.io/core/docs/document-your-data.html
 
-[Main reference documentation]: https://ssbd-ontology.github.io/core/core.html
+[Main reference documentation]: https://ssbd-ontology.github.io/core/ssbd.html
 [Property reference index]: https://ssbd-ontology.github.io/core/properties.html
 [Individuals reference index]: https://ssbd-ontology.github.io/core/individuals.html
 [Matter reference index]: https://ssbd-ontology.github.io/core/matter.html
@@ -90,8 +90,8 @@ This process is explained in more detail in the [tutorial on documenting your da
 [Matter]: https://ssbd-ontology.github.io/core/widoco-matter/index-en.html
 [Models]: https://ssbd-ontology.github.io/core/widoco-models/index-en.html
 [CHEMINF descriptors]: https://ssbd-ontology.github.io/core/widoco-cheminf/index-en.html
-[Turtle file]: https://ssbd-ontology.github.io/core/core.ttl
-[Inferred turtle file]: https://ssbd-ontology.github.io/core/core-inferred.ttl
+[Turtle file]: https://ssbd-ontology.github.io/core/ssbd.ttl
+[Inferred turtle file]: https://ssbd-ontology.github.io/core/ssbd-inferred.ttl
 
 [DCAT-AP 3.0.1]: https://semiceu.github.io/DCAT-AP/releases/3.0.1/
 [DCAT]: https://www.w3.org/TR/vocab-dcat-3/

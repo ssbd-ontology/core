@@ -83,7 +83,7 @@ jobs:
       run: |
         cp *ttl build/
         cp catalog-v001.xml build/
-        cat core.ttl docs/docterms.ttl > build/core.ttl
+        cat ${ONTOLOGY_NAME}.ttl docs/docterms.ttl > build/${ONTOLOGY_NAME}.ttl
         ontoconvert \
             -saw \
             --base-iri="${ONTOLOGY_IRI}/" \
@@ -100,9 +100,9 @@ jobs:
         cat build/${ONTOLOGY_NAME}-s.ttl docs/docterms.ttl > build/${ONTOLOGY_NAME}-squashed.ttl
 
     - name: Generate Ontokit documentation to public
-      # We concatenate the core ontology with docterms.ttl to include terms
+      # We concatenate the full ontology with docterms.ttl to include terms
       # in the documentation that we don't want in the ontology.
-      # Note that this change to core.ttl is only local.
+      # Note that this change to the full ontology is only local.
       # Ontology files are copied to build
       # These are just used for generating documentation
       #
@@ -111,7 +111,7 @@ jobs:
       #
       # Documentation is generated from build into public
       run: |
-        ontokit docs --imported --recursive --ontology-file=build/core.ttl --docs-dir=docs .
+        ontokit docs --imported --recursive --ontology-file=build/${ONTOLOGY_NAME}.ttl --docs-dir=docs .
         touch public/.nojekyll
 
 
@@ -145,7 +145,7 @@ jobs:
     - name: Generate Widoco documentation for SSbD Core Ontology
       run: |
         java -jar widoco-1.4.25-jar-with-dependencies_JDK-17.jar \
-            -ontFile core.ttl \
+            -ontFile ${ONTOLOGY_NAME}.ttl \
             -outFolder public/widoco \
             -getOntologyMetadata \
             -oops \

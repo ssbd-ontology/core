@@ -1,4 +1,4 @@
-ONTOLOGY_NAME: core
+ONTOLOGY_NAME: ssbd
 ONTOLOGY_PREFIX: ssbd
 ONTOLOGY_IRI: https://w3id.org/ssbd
 GITHUB_REPOSITORY: ssbd-ontology/core
@@ -14,7 +14,7 @@ REFERENCE_SUBSECTIONS: all
 REFERENCE_INDICES:
   - title: Properties Index
     ontology_files: 
-      - build/core-squashed.ttl
+      - build/ssbd-squashed.ttl
     docfile: properties.rst
     # iri_regex: https://example.org/other
     imported: false
@@ -22,7 +22,7 @@ REFERENCE_INDICES:
     subsections: annotation_properties,object_properties,data_properties
   - title: Individuals Index
     ontology_files:
-      - build/core-squashed.ttl
+      - build/ssbd-squashed.ttl
     docfile: individuals.rst
     imported: false
     recursive: false

@@ -4,33 +4,41 @@ This page gives a quick overview of how the SSbD Core Ontology is assembled from
 
 ## Core import structure
 
-The root ontology in `core.ttl` imports the following core modules:
+The SSbD Core Ontology is split into modules, following the approach used by [EMMO](https://github.com/emmo-repo/EMMO):
+each module imports the modules whose terms it uses, and one file imports all modules.
 
-- [`Reused terms`](https://w3id.org/ssbd/core/reused-terms)
-- [`Matter module`](https://w3id.org/ssbd/core/matter)
-- [`Models module`](https://w3id.org/ssbd/core/models)
-- [`Cheminf`](https://w3id.org/ssbd/core/cheminf)
-- [`SSbD taxonomy`](https://w3id.org/ssbd/core/ssbd-taxonomy)
+- [`ssbd.ttl`](https://w3id.org/ssbd/core/ssbd) imports all modules and makes up the full SSbD Core Ontology. It defines no terms itself.
+- [`core.ttl`](https://w3id.org/ssbd/core/core) is the base module. It defines the top-level classes and the parthood, causal and semiotic relations that the other modules build on.
+- [`reused-terms.ttl`](https://w3id.org/ssbd/core/reused-terms) contains the terms reused from other vocabularies (DCAT, PROV-O, Dublin Core, ...).
 
 In simplified form:
 
 ```text
-core
-  -> reused-terms
-  -> matter
-  -> models
-  -> cheminf
-  -> ssbd-taxonomy
+ssbd
+  -> core -> reused-terms
+  -> contributors -> reused-terms
+  -> matter -> core
+  -> models -> core
+  -> ssbd-taxonomy -> core
+  -> biological-descriptors -> core
+  -> physical-descriptors -> core
+  -> cheminf-mappings -> core, cheminf
+                               cheminf -> reused-terms
 ```
+
+Since every module imports `core`, each module can be loaded on its own, with all the classes and relations it uses.
+The full ontology is available at https://w3id.org/ssbd/, as a single squashed file with all modules.
 
 ## Additional alignment and mapping modules
 
 The repository also contains alignment modules that connect SSbD concepts to external vocabularies:
 
-- `chebi-mappings.ttl`(https://w3id.org/ssbd/core/chebi-mappings) links SSbD/EMMO concepts to ChEBI.
-- `dcat-mappings.ttl`(https://w3id.org/ssbd/core/dcat-mappings) aligns SSbD terms with DCAT terms. 
+- [`chebi-mappings.ttl`](https://w3id.org/ssbd/core/chebi-mappings) links SSbD/EMMO concepts to ChEBI.
+- [`dcat-mappings.ttl`](https://w3id.org/ssbd/core/dcat-mappings) aligns SSbD terms with DCAT terms.
+- [`emmo-mappings.ttl`](https://w3id.org/ssbd/core/emmo-mappings) aligns SSbD terms with EMMO.
 
-These mapping modules are useful for interoperability and integration workflows.
+These mapping modules import `core`, but are not imported by `ssbd`. Import them explicitly when needed.
+They are useful for interoperability and integration workflows.
 
 ## Module documentation pages
 
