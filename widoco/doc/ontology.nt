@@ -1,0 +1,97 @@
+<https://w3id.org/ssbd/core/ssbd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://w3id.org/ssbd/core/ssbd> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/ssbd/core/0.1.0/ssbd> .
+<https://w3id.org/ssbd/core/ssbd> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/ssbd/core/0.1.0/biological-descriptors> .
+<https://w3id.org/ssbd/core/ssbd> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/ssbd/core/0.1.0/cheminf-mappings> .
+<https://w3id.org/ssbd/core/ssbd> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/ssbd/core/0.1.0/contributors> .
+<https://w3id.org/ssbd/core/ssbd> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/ssbd/core/0.1.0/core> .
+<https://w3id.org/ssbd/core/ssbd> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/ssbd/core/0.1.0/matter> .
+<https://w3id.org/ssbd/core/ssbd> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/ssbd/core/0.1.0/models> .
+<https://w3id.org/ssbd/core/ssbd> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/ssbd/core/0.1.0/physical-descriptors> .
+<https://w3id.org/ssbd/core/ssbd> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/ssbd/core/0.1.0/ssbd-taxonomy> .
+<https://w3id.org/ssbd/core/ssbd> <http://data.europa.eu/r5r/status> "Under Development" .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/abstract> "The SSbD Core Ontology provides the semantic basis for safe and sustainability by design.\n\nThe SSbD Core Ontology expands on the annotation schema provided by tripper, which again expands on the DCAT-AP.\n\nSafe and sustainable by design (SSbD) can be described as an approach that focuses on providing a function (or service), while avoiding onerous environmental footprints and chemical properties that may be harmful to human health or the environment.  In essence, the SSbD approach aims to identifying and minimizing, at an early phase of the innovation process, the impacts concerning safety for humans and the environment and for sustainability, minimizing the environmental footprint, in particular regarding climate change and resource use and, protecting ecosystems and biodiversity, taking a lifecycle perspective. The SSbD approach addresses the safety and sustainability of the material/ chemical/ product and associated processes along the whole life cycle, including all the steps of the research and development (R&D) phase, production, use, recycling, and disposal.\n\n"@en .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/bibliographicCitation> "xxx" .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0003-4250-4584> .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/created> "2025-09-08" .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0001-8869-3718> .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0002-0719-4907> .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0002-1560-809X> .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0002-1849-5246> .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0002-2705-2068> .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0002-3372-4801> .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0002-6396-0848> .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0002-8053-8198> .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/hasFormat> <https://www.w3.org/TR/turtle/> .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/license> "https://creativecommons.org/licenses/by/4.0/legalcode" .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/publisher> <https://pink-project.eu/> .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/dc/terms/title> "SSbD Core Ontology"@en .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/ontology/bibo/doi> "tbd" .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/ontology/bibo/status> <http://purl.org/ontology/bibo/status/forthcoming> .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/vocab/vann/preferredNamespacePrefix> "ssbd" .
+<https://w3id.org/ssbd/core/ssbd> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/ssbd/" .
+<https://w3id.org/ssbd/core/ssbd> <http://www.w3.org/2002/07/owl#priorVersion> "0.0.1" .
+<https://w3id.org/ssbd/core/ssbd> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+<https://w3id.org/ssbd/core/ssbd> <http://xmlns.com/foaf/0.1/homepage> <https://ssbd-ontology.github.io/core/> .
+<https://w3id.org/ssbd/core/ssbd> <http://xmlns.com/foaf/0.1/logo> <https://tess.elixir-europe.org/system/content_providers/images/000/000/777/original/pink-logo-orange-colorB-500.png> .
+<https://w3id.org/ssbd/core/ssbd> <https://w3id.org/widoco/vocab#introduction> "\nThe SSbD Core Ontology has a modular structure and aims to cover the following features:\n\n* Allow to categorise resources (datasets, models, software, etc) according to their SSbD dimensions and categories/sub-categories.\n* Provenance, based on the [PROV-O](https://www.w3.org/TR/prov-o/) ontology. PROV-O is fully adapted by the SSbD Core Ontology, having the three top-level PROV-O classes, *Activity*, *Entity* and *Agent* in root.\n* Extension of the basic PROV-O provenance to complex scientific workflows with spatial and temporal parts.\n* Allow documentation of workflows that have not (yet) been executed. Such documentation is done at class-level. When executed individuals should be created for the evaluated activities and their input and output providing a full PROV-O provenance graph.\n* Top-level taxonomy for (advanced) materials and chemicals based on [EMMO](https://emmc.eu/emmo/) with mappings to [ChEBI](https://www.ebi.ac.uk/chebi/) for chemicals.\n* Categorisation models.\n* Strong taxonomy for relations, which are grouped into:\n  - [parthood relations](https://ssbd-ontology.github.io/core/docs/background.html#parthood-relations), based on mereology\n  - [causal relations](https://ssbd-ontology.github.io/core/docs/background.html#causal-relations), based on causality\n  - [semiotic relations](https://ssbd-ontology.github.io/core/docs/background.html#semiotic-relations), based on [Pierse semiotics](https://plato.stanford.edu/entries/peirce-semiotics/)\n\nSeparate reference documentations exists for the following sub-modules:\n\n* [ddoc](https://ssbd-ontology.github.io/core/widoco-ddoc/index-en.html): The Tripper data documentation vocabulary, with terms reused from other ontologies and vocabularies. Mainly [Dublin Core](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/), [FOAF](http://xmlns.com/foaf/spec/) and similar basic vocabularies.\n* [reused-terms](https://ssbd-ontology.github.io/core/widoco-reused-terms/index-en.html): Additional reused terms by the SSbD Core Ontology ([DCAT](https://www.w3.org/TR/vocab-dcat-3/), [PROV-O](https://www.w3.org/TR/prov-o/), etc).\n* [matter](https://ssbd-ontology.github.io/core/widoco-matter/index-en.html): Taxonomy for (advanced) materials and chemicals\n* [models](https://ssbd-ontology.github.io/core/widoco-models/index-en.html): Taxonomy for models.\n\nThe root of the SSbD Core Ontology is shown below. More information can be found in the [background](https://ssbd-ontology.github.io/core/docs/background.html) section.\n\n"@en .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://data.europa.eu/r5r/status
+<http://data.europa.eu/r5r/status> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/abstract
+<http://purl.org/dc/terms/abstract> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/bibliographicCitation
+<http://purl.org/dc/terms/bibliographicCitation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/contributor
+<http://purl.org/dc/terms/contributor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/hasFormat
+<http://purl.org/dc/terms/hasFormat> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/publisher
+<http://purl.org/dc/terms/publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/ontology/bibo/doi
+<http://purl.org/ontology/bibo/doi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/ontology/bibo/status
+<http://purl.org/ontology/bibo/status> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://xmlns.com/foaf/0.1/homepage
+<http://xmlns.com/foaf/0.1/homepage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://xmlns.com/foaf/0.1/logo
+<http://xmlns.com/foaf/0.1/logo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://w3id.org/widoco/vocab#introduction
+<https://w3id.org/widoco/vocab#introduction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
