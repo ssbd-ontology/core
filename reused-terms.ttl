@@ -1,4 +1,4 @@
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix mwl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -408,6 +408,24 @@ dcterms:format a owl:AnnotationProperty ;
     vann:usageNote "dcat:mediaType SHOULD be used if the type of the distribution is defined by [IANA](https://www.w3.org/TR/vocab-dcat-3/#bib-iana-media-types)."@en ;
     rdfs:domain dcat:Distribution .
     #rdfs:range dcterms:MediaTypeOrExtent .
+
+dcat:mediaType
+  a rdf:Property ;
+  a owl:ObjectProperty ;
+  rdfs:domain dcat:Distribution ;
+  rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
+  rdfs:label "media type"@en ;
+  skos:prefLabel "mediaType" ;
+  #rdfs:range dcterms:MediaType ;
+  rdfs:subPropertyOf dcterms:format ;
+  skos:definition "The media type of the distribution as defined by IANA."@en ;
+  skos:scopeNote "This property SHOULD be used when the media type of the distribution is defined in the IANA media types registry https://www.iana.org/assignments/media-types/, otherwise dcterms:format MAY be used with different values."@en .
+
+dcterms:publisher a owl:AnnotationProperty ;
+    skos:prefLabel "publisher"@en ;
+    rdf:label "publisher"@en ;
+    skos:definition "An entity responsible for making the resource available."@en ;
+    vann:usageNote "Examples of a Publisher include a person, an organization, or a service. Typically, the name of a Publisher should be used to indicate the entity."@en .
 
 dcterms:identifier a owl:AnnotationProperty ;
     skos:prefLabel "identifier"@en ;
